@@ -1,0 +1,40 @@
+/* Ember Coast Grand Prix — page chrome. The game itself is drawn on canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #10151c;
+  overflow: hidden;
+}
+
+#stage {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 40%, #1a2230 0%, #10151c 70%);
+}
+
+#game {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  width: auto;
+  height: auto;
+  background: #2c6e35;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+  cursor: default;
+}
+
+#game:focus {
+  outline: 2px solid rgba(255, 211, 77, 0.6);
+  outline-offset: -2px;
+}
+
+#fallback {
+  color: #e8e4d8;
+  font: 16px system-ui, sans-serif;
+  text-align: center;
+  padding: 2em;
+}
